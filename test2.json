@@ -1,0 +1,96 @@
+{
+  "nextBarcode": 100000000013,
+  "products": [
+    {
+      "barcode": 100000000000,
+      "name": "Whole Milk 1L",
+      "category": "Dairy",
+      "price": 1.9900,
+      "quantity": 50
+    },
+    {
+      "barcode": 100000000001,
+      "name": "Cheddar Cheese 200g",
+      "category": "Dairy",
+      "price": 3.4900,
+      "quantity": 30
+    },
+    {
+      "barcode": 100000000002,
+      "name": "White Bread",
+      "category": "Bakery",
+      "price": 2.2900,
+      "quantity": 40
+    },
+    {
+      "barcode": 100000000003,
+      "name": "Sourdough Loaf",
+      "category": "Bakery",
+      "price": 3.9900,
+      "quantity": 20
+    },
+    {
+      "barcode": 100000000004,
+      "name": "Chicken Breast 1kg",
+      "category": "Meat",
+      "price": 7.9900,
+      "quantity": 25
+    },
+    {
+      "barcode": 100000000005,
+      "name": "Ground Beef 500g",
+      "category": "Meat",
+      "price": 5.4900,
+      "quantity": 20
+    },
+    {
+      "barcode": 100000000006,
+      "name": "Apple Bag 1kg",
+      "category": "Produce",
+      "price": 2.4900,
+      "quantity": 60
+    },
+    {
+      "barcode": 100000000007,
+      "name": "Banana Bunch",
+      "category": "Produce",
+      "price": 1.2900,
+      "quantity": 45
+    },
+    {
+      "barcode": 100000000008,
+      "name": "Orange Juice 1L",
+      "category": "Beverages",
+      "price": 3.1900,
+      "quantity": 35
+    },
+    {
+      "barcode": 100000000009,
+      "name": "Sparkling Water 6pk",
+      "category": "Beverages",
+      "price": 4.9900,
+      "quantity": 28
+    },
+    {
+      "barcode": 100000000010,
+      "name": "Frozen Pizza",
+      "category": "Frozen",
+      "price": 5.9900,
+      "quantity": 18
+    },
+    {
+      "barcode": 100000000011,
+      "name": "Potato Chips 200g",
+      "category": "Snacks",
+      "price": 2.7900,
+      "quantity": 55
+    },
+    {
+      "barcode": 100000000012,
+      "name": "Test Item",
+      "category": "Snacks",
+      "price": 2.9900,
+      "quantity": 10
+    }
+  ]
+}
